@@ -1,15 +1,18 @@
-import GameSection from "./_components/gameSection";
-import Stats from "./_components/statsSection";
-import Testimonials from "./_components/testimonialsSection";
+import { featuredGames } from "@/data/featuredGames";
+import FeaturedGameCard from "./_components/FeaturedGameCard";
+import ReviewsSection from "./_components/ReviewsSection";
+import StatsSection from "./_components/StatsSection";
 
-const page = () => {
+export const metadata = { title: "Portfolio | GameGallery" };
+
+export default function PortfolioPage() {
   return (
     <main>
-      <Stats />
-      <GameSection />
-      <Testimonials />
+      <StatsSection />
+      {featuredGames.map((game) => (
+        <FeaturedGameCard key={game.title} game={game} />
+      ))}
+      <ReviewsSection />
     </main>
   );
-};
-
-export default page;
+}

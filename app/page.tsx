@@ -1,17 +1,17 @@
-import GameOfTheweek from "./components/sections/gameOfTheWeek";
-import Hero from "./components/sections/heroSection";
-import Projects from "./components/sections/projects";
-import Services from "./components/sections/services";
-import Trending from "./components/sections/trending";
+import GameOfTheWeekSection from "./_components/GameOfTheWeekSection";
+import HeroSection from "./_components/HeroSection";
+import ProjectsSection from "./_components/ProjectsSection";
+import ServicesSection from "./_components/ServicesSection";
+import TrendingSection from "./_components/TrendingSection";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <main className="">
-      <Hero />
-      <Trending />
-      <GameOfTheweek />
-      <Services />
-      <Projects />
+    <main>
+      <HeroSection />
+      <TrendingSection />
+      <GameOfTheWeekSection />
+      <ServicesSection />
+      <ProjectsSection />
     </main>
   );
 }

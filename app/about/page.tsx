@@ -1,17 +1,17 @@
-import AboutSection from "./_components/About";
-import Hero from "./_components/aboutHero";
-import Team from "./_components/teamSection";
-import Testimonials from "./_components/testimonialsSection";
+import AboutHero from "./_components/AboutHero";
+import AboutSection from "./_components/AboutSection";
+import TeamSection from "./_components/TeamSection";
+import WhyUsSection from "./_components/WhyUsSection";
 
-const page = () => {
+export const metadata = { title: "About Us | GameGallery" };
+
+export default function AboutPage() {
   return (
     <main>
-      <Hero />
-      <Testimonials />
+      <AboutHero />
+      <WhyUsSection />
       <AboutSection />
-      <Team />
+      <TeamSection />
     </main>
   );
-};
-
-export default page;
+}

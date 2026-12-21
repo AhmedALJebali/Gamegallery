@@ -23,64 +23,32 @@ A modern, responsive web application built with Next.js, Tailwind CSS, and TypeS
 ## Folder Structure
 
 ```
-app
-├── favicon.ico
-├── globals.css
-├── layout.tsx
-├── page.tsx
-├── about
-│   ├── page.tsx
-│   └── _components
-│       ├── About.tsx
-│       ├── aboutHero.tsx
-│       ├── teamCard.tsx
-│       ├── teamSection.tsx
-│       ├── testimonialCard.tsx
-│       └── testimonialsSection.tsx
-├── components
-│   ├── cards
-│   │   ├── serviceCard.tsx
-│   │   └── trendingCard.tsx
-│   ├── layout
-│   │   └── navBar.tsx
-│   ├── sections
-│   │   ├── footer.tsx
-│   │   ├── gameOfTheWeek.tsx
-│   │   ├── heroSection.tsx
-│   │   ├── projects.tsx
-│   │   ├── services.tsx
-│   │   ├── subscribeSection.tsx
-│   │   └── trending.tsx
-│   └── ui
-│       ├── breadCrump.tsx
-│       └── darkModeToggle.tsx
-├── contact
-│   ├── page.tsx
-│   └── _components
-│       ├── contactForm.tsx
-│       └── mapEmbed.tsx
-├── news
-│   ├── page.tsx
-│   └── _components
-│       ├── detailedPost.tsx
-│       ├── newsHero.tsx
-│       └── postCard.tsx
-└── portfolio
-    ├── page.tsx
-    └── _components
-        ├── gameCard.tsx
-        ├── gameSection.tsx
-        ├── statsSection.tsx
-        └── testimonialsSection.tsx
-
+app/
+├── layout.tsx              root layout: navbar, subscribe section, footer, theme script
+├── page.tsx                home page
+├── _components/            home sections (hero, trending, game of the week, services, projects)
+├── about/                  about page and its sections (hero, why us, about, team)
+├── portfolio/              portfolio page (stats, featured games, reviews)
+├── news/                   news page (hero, featured posts, post cards)
+├── contact/                contact page (world map, contact details, form)
+└── components/
+    ├── layout/             navbar, footer, subscribe section
+    └── ui/                 breadcrumb, theme toggle, coverflow carousel, see all button
+data/                       all page content: games, services, team, reviews, posts, stats...
+types/                      one file per data shape, re-exported from types/index.ts
+hooks/                      useTheme, useImageSizes
+lib/                        theme script that runs before the page paints
+public/                     images and icons
 ```
+
+To change text, images or list items, edit the files in `data/`. Components only render that data.
 
 ## Getting Started
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/gamegallery.git
-   cd gamegallery
+   git clone https://github.com/AhmedALJebali/Gamegallery.git
+   cd Gamegallery
    ```
 
 2. **Install dependencies**
@@ -101,9 +69,5 @@ app
 ## Customization
 
 - Update theme colors in `globals.css` or Tailwind config
-- Add new sections under `app/components/sections`
+- Add home sections under `app/_components`, and page sections under each page's `_components` folder
 - Manage routing via the `app/` folder using Next.js App Router
-
-## License
-
-This project is open-source and available under the [MIT License](LICENSE).

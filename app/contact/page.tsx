@@ -1,12 +1,17 @@
-import ContactForm from "./_components/contactForm";
-import Map from "./_components/mapEmbed";
-const page = () => {
+import ContactDetails from "./_components/ContactDetails";
+import ContactForm from "./_components/ContactForm";
+import WorldMap from "./_components/WorldMap";
+
+export const metadata = { title: "Contact Us | GameGallery" };
+
+export default function ContactPage() {
   return (
     <main>
-      <Map />
+      <section className="relative w-[95%] max-w-7xl mx-auto bg-cover bg-center">
+        <WorldMap />
+        <ContactDetails />
+      </section>
       <ContactForm />
     </main>
   );
-};
-
-export default page;
+}
